@@ -1,0 +1,2 @@
+# otherworld-town
+AI town
